@@ -1,6 +1,5 @@
 ##################################TV ABERTA
 
-
 #EXTINF:-1tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/14bb184c151e53c2210b218fff80f69e.webp"group-title="TV ABERTA",Caravana Play
 https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d4c57d1d109372f3fac1e91b0a0f7086.webp"group-title="TV ABERTA",TV Sonata digital
@@ -234,7 +233,8 @@ http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
 
 ################################## TV GOSPEL
 
-
+#EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bf64a6c1f59709514cf0d763b6c0faa6.webp"group-title="TV GOSPEL",teste
+https://stmv5.voxtvhd.com.br/benedito2556/benedito2556/playlist.m3u8
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bf64a6c1f59709514cf0d763b6c0faa6.webp"group-title="TV GOSPEL",Tv radio da familha
 https://video11.logicahost.com.br/radiodafamilia/radiodafamilia/playlist.m3u8
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bf64a6c1f59709514cf0d763b6c0faa6.webp"group-title="TV GOSPEL",Tv Adorador Gospel Ao Vivo
