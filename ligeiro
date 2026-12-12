@@ -4,7 +4,7 @@
 #EXTINF:-1tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/14bb184c151e53c2210b218fff80f69e.webp"group-title="TV ABERTA",Caravana Play
 https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/d4c57d1d109372f3fac1e91b0a0f7086.webp"group-title="TV ABERTA",TV Sonata
-https://video04.logicahost.com.br/isonata/isonata/chunklist_w1194517416.m3u8
+https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 #EXTINF:-1tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/44db0c12711ce2d991d60021cda8a8d2.webp"group-title="TV ABERTA",Tv Cidade Brasil Ao Vivo
 https://stmv2.samcast.com.br/tvcidadebrasil/tvcidadebrasil/playlist.m3u8?hls_ctx=227h443s
 #EXTINF:-1tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/99952bc10e0b9a0eeb6f47cbf054a87e.webp"group-title="TV ABERTA",TV Mais Brasil
