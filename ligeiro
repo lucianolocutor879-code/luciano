@@ -235,7 +235,8 @@ http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8
 ################################## TV GOSPEL
 
 
-
+#EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bf64a6c1f59709514cf0d763b6c0faa6.webp"group-title="TV GOSPEL",Tv radio da familha
+https://video11.logicahost.com.br/radiodafamilia/radiodafamilia/playlist.m3u8
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bf64a6c1f59709514cf0d763b6c0faa6.webp"group-title="TV GOSPEL",Tv Adorador Gospel Ao Vivo
 https://stmv1.voxtvhd.com.br/tvadoradorgospel/tvadoradorgospel/playlist.m3u8?hls_ctx=wf577m0p
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/bf64a6c1f59709514cf0d763b6c0faa6.webp"group-title="TV GOSPEL",Tv Ponta Verde Ao Vivovo
