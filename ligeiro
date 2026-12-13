@@ -452,6 +452,11 @@ plugin://plugin.video.youtube/?path=/root/video&action=play_video&videoid=YowjWr
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/956249947191e0e94a5a4768b952d303.webp"group-title="TV FILMES 24HORAS",busola 2
 plugin://plugin.video.youtube/?path=/root/video&action=play_video&videoid=2Ky9AdnW3qo
 
+#EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/956249947191e0e94a5a4768b952d303.webp"group-title="TV FILMES 24HORAS",TV REDE BRASOL
+plugin://plugin.video.youtube/?path=/root/video&action=play_video&videoid==cAPD4i7mBNc
+
+#EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/956249947191e0e94a5a4768b952d303.webp"group-title="TV FILMES 24HORAS",PATROA
+plugin://plugin.video.youtube/?path=/root/video&action=play_video&videoid=7WXwW4byfKY
 
 
 
