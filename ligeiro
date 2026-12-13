@@ -450,7 +450,7 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_6.m3u8
 plugin://plugin.video.youtube/?path=/root/video&action=play_video&videoid=YowjWr385Qc
 
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/956249947191e0e94a5a4768b952d303.webp"group-title="TV FILMES 24HORAS",busola 2
-plugin://plugin.video.com/watch?v=2Ky9AdnW3qo=play_video&videoid=dRHj817Pk
+plugin://plugin.video..youtube/?path=?v=2Ky9AdnW3qo=play_video&videoid=dRHj817Pk
 
 
 
