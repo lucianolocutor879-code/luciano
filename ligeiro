@@ -458,19 +458,14 @@ plugin://plugin.video.youtube/?path=/root/video&action=play_video&videoid=cAPD4i
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/956249947191e0e94a5a4768b952d303.webp"group-title="TV FILMES 24HORAS",PATROA
 plugin://plugin.video.youtube/?path=/root/video&action=play_video&videoid=7WXwW4byfKY
 
-
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/956249947191e0e94a5a4768b952d303.webp"group-title="TV FILMES 24HORAS",PEGAD
 plugin://plugin.video.youtube/?path=/root/video&action=play_video&videoid=IO60xPAuG94
-
-
 
 #EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/956249947191e0e94a5a4768b952d303.webp"group-title="TV FILMES 24HORAS",FILMES
 plugin://plugin.video.youtube/?path=/root/video&action=play_video&videoid=vXOB84nfj4Q
 
-
-
-
-
+#EXTINF: -1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/956249947191e0e94a5a4768b952d303.webp"group-title="TV FILMES 24HORAS",FILMES TESTE YOU TUBE 
+https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1797153631/ei/_w4ea7CBMsqQobIPqbTJgQc/ip/2804%3Ad47%3A7115%3A6300%3A22%3Ad608%3A9e32%3A3768/id/b67191511480a17a/source/youtube/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/playback_host/rr2---sn-uxaxh5g-nn5k.googlevideo.com/cps/738/met/1797132031%2C/mh/xx/mm/18%2C29/mn/sn-uxaxh5g-nn5k%2Csn-2obg05-cn/ms/aub%2Crdu/mv/m/mvi/2/pl/40/rms/aub%2Caub/hfr/1/demuxed/1/tts_caps/1/maudio/1/pcm2/no/gcr/br/initcwndbps/1804750/bui/AZFAFb9WnmzDR2vIwbLbMRRmbjk8RxUgOz1O15bsUJJlXxSJ_4WQMFMCslgkwR9ErsBGPRfnNe_W_p1Z/spc/nfZ8ZoMGxyw7aMgm7_wdUqEQisguXsARP0-DrTgb3etRboW-gzqOWmp04_WZp10/vprv/1/go/1/rqh/5/epbp/1/mt/1797131584/fvip/3/nvgoi/1/short_key/1/ncsapi/1/keepalive/yes/fexp/51565115/dover/13/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cdemuxed%2Ctts_caps%2Cmaudio%2Cpcm2%2Cgcr%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Citag%2Cplaylist_type/sig/AE0s2JYwRgIhAIyjjg1tMk4lU0ZFgk1k-wagL7JbQbkdLKVQ4bf_RqW1AiEAk9jY1DdLGkfp7XideZdocHVvvAJa1f6gyXzuJ04CfRw%3D/lsparams/playback_host%2Ccps%2Cmet%2Cmh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Crms%2Cinitcwndbps/lsig/APaTxxMwRQIgVvu_z-qAzBh20a6UQ8o40YQ_HKiZDovIdQMUjV3JQeECIQCsGoJAuEOexkPUWYCqApqpkvwI9y0b_Mtib6iRe7xObw%3D%3D/file/index.m3u8
 
 #################################  TV GLOB RECORD SBT
 
